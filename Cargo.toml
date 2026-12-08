@@ -9,7 +9,7 @@ colored = "3.0.0"
 display-info = "0.5.6"
 dirs = "6.0.0"
 flume = "0.12"
-freya = { git = "https://github.com/marc2332/freya.git", branch = "main", features = ["engine", "html"] }
+freya = { version = "0.5.4", features = ["engine", "html"] }
 
 gumdrop = "0.8.1"
 interprocess = "2.4.2"
@@ -30,7 +30,7 @@ windows = "0.62.2"
 
 [package]
 name = "orbolay"
-version = "4.3.1"
+version = "4.4.0"
 edition = "2024"
 rust-version = "1.95"
 description = "Quick, small, native, multi-platform Discord overlay alternative"
